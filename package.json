@@ -1,0 +1,14 @@
+{
+  "name": "graphql-schema-toolkit",
+  "version": "1.0.0",
+  "description": "GraphQL schema stitching and federation toolkit for microservice APIs",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest --coverage",
+    "lint": "eslint src/"
+  },
+  "keywords": [],
+  "author": "diazeddy",
+  "license": "MIT"
+}
